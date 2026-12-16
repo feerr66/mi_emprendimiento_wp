@@ -3,6 +3,24 @@
 **Emprendimiento:** Rocky's Garage (Servicio Automotriz - Villa Alemana)  
 **Fecha:** 25 de noviembre de 2026 · **Última corrección:** 18 de noviembre de 2026
 
+**Agrego tema destacado**
+## ⭐ Mi tema (destacado)
+
+- **Tema:** Twenty Twenty-Five
+- **Camino:** 1 (tema de WordPress)
+- **De dónde lo obtuve:** viene incluido con WordPress. Ficha oficial: https://wordpress.org/themes/twentytwentyfive/
+- **Versión:** 1.5
+- **Requiere:** WordPress 6.7 o más y PHP 7.2 o más
+- **Probado en mi sitio con:** WordPress 7.0.2, funcionando en producción
+- **Gratis:** Sí
+- **Lo que mi sitio necesita y el tema permite:** logo, menú, página de inicio fija, blog con entradas y páginas (Inicio, Nosotros, Contacto)
+
+**Por qué lo elegí:** Es el tema oficial de WordPress, es gratuito y lo mantiene el equipo de WordPress. Me permite poner el logo de Rocky's Garage, el menú y una página de inicio fija, y trae diseños listos para blog y páginas de servicios. Es liviano, así que ayuda a que el sitio cargue rápido en el celular. Así puedo dedicarme a que el home explique en pocos segundos qué ofrece el taller: frenos, embrague, culatas y mantenciones.
+
+**Cambio respecto de la Sumativa 2:** en la Sumativa 2 declaré un tema propio ("Rocky Garage Theme"). Hoy mi sitio publicado usa Twenty Twenty-Five. Razón: preferí usar un tema oficial y estable para dedicar mi tiempo al contenido del home.
+
+---
+
 ---
 
 ## 1. Plugins (10 pts)
