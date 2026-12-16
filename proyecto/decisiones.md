@@ -53,8 +53,8 @@
 
 ## 3. Plan del tema (5 pts)
 
-* **Nombre del tema:** Rocky Garage Theme
-* **Custom o descargado:** Custom, porque permite maquetar a medida los servicios de mecánica ligada y mantener una carga ultra rápida sin código innecesario.
+- **Nombre del tema:** Twenty Twenty-Five
+- **Custom o descargado:** Descargado (viene incluido con WordPress), porque es oficial, gratuito y liviano, y me permite concentrarme en el contenido del home.
 * **Carta Gantt del desarrollo del sitio (5 al 25 de noviembre):**
 
 | Etapa | Desde | Hasta | Notas |
