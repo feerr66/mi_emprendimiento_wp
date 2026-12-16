@@ -3,7 +3,6 @@
 **Emprendimiento:** Rocky's Garage (Servicio Automotriz - Villa Alemana)  
 **Fecha:** 25 de noviembre de 2026 · **Última corrección:** 18 de noviembre de 2026
 
-**Agrego tema destacado**
 ## ⭐ Mi tema (destacado)
 
 - **Tema:** Twenty Twenty-Five
