@@ -15,7 +15,7 @@
 - **Producción:** ![Home publicado](capturas/capturaInicio.png)
 
 ## 4. Lighthouse (móvil, producción, con fecha)
-![Lighthouse en modo móvil](capturas/capturaporcentaje.png)
+![Lighthouse en modo móvil](capturas/capturaporcentajes.png)
 
 - **Explicación si alguna categoría no quedó en verde:** En hosting gratuito (como InfinityFree), **Rendimiento** puede verse afectado por tiempos de respuesta del servidor o peso de imágenes, por lo que se priorizó comprimir imágenes y mantener accesibilidad, SEO y buenas prácticas en buen estado. *(Ajusta según tu medición final real).*
 
