@@ -6,13 +6,13 @@
 - **Repositorio público:** `https://github.com/feerr66/mi_emprendimiento_wp`.
 
 ## 2. Prototipo de Stitch vs. Home publicado
-(capturas/capturaStich.png)  
-
+![Prototipo de Stitch](capturas/capturaStich.png)
+![Home publicado](capturas/capturaInicio.png)
 
 
 ## 3. Sitio en Local y en producción
-- **Local:** *(pega aquí el pantallazo de tu sitio corriendo en Local)*
-- **Producción:** *(pega aquí el pantallazo de `https://rockys-garage.infinityfree.me`)*
+- **Local:** ![Sitio en Local](capturas/capturaLocal.jpeg)
+- **Producción:** ![Home publicado](capturas/capturaInicio.png)
 
 ## 4. Lighthouse (móvil, producción, con fecha)
 *(Pega aquí el pantallazo de Lighthouse en modo móvil sobre `https://rockys-garage.infinityfree.me` mostrando las cuatro categorías y la fecha)*
