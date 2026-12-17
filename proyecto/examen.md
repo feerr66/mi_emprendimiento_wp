@@ -6,7 +6,7 @@
 - **Repositorio público:** `https://github.com/feerr66/mi_emprendimiento_wp`.
 
 ## 2. Prototipo de Stitch vs. Home publicado
-![Sitio corriendo en Local](captura Stich.png).
+(capturas/capturaStich.png)  
 
 
 
