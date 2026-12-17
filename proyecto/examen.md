@@ -6,7 +6,8 @@
 - **Repositorio público:** `https://github.com/feerr66/mi_emprendimiento_wp`.
 
 ## 2. Prototipo de Stitch vs. Home publicado
-(proyecto/captura Stich.png)
+![Sitio corriendo en Local](proyecto/captura Stich.png).
+
 
 ## 3. Sitio en Local y en producción
 - **Local:** *(pega aquí el pantallazo de tu sitio corriendo en Local)*
