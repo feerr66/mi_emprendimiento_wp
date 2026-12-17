@@ -15,7 +15,7 @@
 - **Producción:** ![Home publicado](capturas/capturaInicio.png)
 
 ## 4. Lighthouse (móvil, producción, con fecha)
-*(Pega aquí el pantallazo de Lighthouse en modo móvil sobre `https://rockys-garage.infinityfree.me` mostrando las cuatro categorías y la fecha)*
+![Lighthouse en modo móvil](capturas/capturaporcentaje.png)
 
 - **Explicación si alguna categoría no quedó en verde:** En hosting gratuito (como InfinityFree), **Rendimiento** puede verse afectado por tiempos de respuesta del servidor o peso de imágenes, por lo que se priorizó comprimir imágenes y mantener accesibilidad, SEO y buenas prácticas en buen estado. *(Ajusta según tu medición final real).*
 
